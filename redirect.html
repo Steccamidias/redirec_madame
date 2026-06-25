@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redirecionando para o WhatsApp...</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '801468391828720');
+fbq('track', 'PageView');
+fbq('track', 'Lead');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=801468391828720&ev=PageView&noscript=1"
+/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f5f5;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    text-align: center;
+  }
+  .container {
+    padding: 30px;
+  }
+  .spinner {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #e0e0e0;
+    border-top-color: #25D366;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px auto;
+  }
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  p {
+    color: #333;
+    font-size: 16px;
+    margin: 0;
+  }
+  a {
+    color: #25D366;
+    text-decoration: none;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="spinner"></div>
+  <p>Redirecionando para o WhatsApp...</p>
+  <p style="margin-top:10px; font-size:14px;">
+    Não foi redirecionado automaticamente?
+    <br>
+    <a id="manualLink" href="#">Clique aqui</a>
+  </p>
+</div>
+
+<script>
+  // Dados do redirecionamento
+  var numero = "5514988272899";
+  var mensagem = "Vim de um anúncio e gostaria de saber mais sobre os calçados em atacado...";
+  var urlWhatsapp = "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensagem);
+
+  document.getElementById("manualLink").href = urlWhatsapp;
+
+  // Pequeno delay para garantir que o Pixel disparou o PageView antes do redirect
+  setTimeout(function () {
+    window.location.href = urlWhatsapp;
+  }, 800);
+</script>
+
+</body>
+</html>
